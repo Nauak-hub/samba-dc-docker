@@ -1,0 +1,65 @@
+# ========================================
+# Samba AD DC com Docker
+# Arquivos que nao devem ser versionados
+# ========================================
+
+# Credenciais e variaveis de ambiente
+.env
+.env.*
+!.env.example
+
+credenciais.txt
+credenciais.local.*
+senhas.txt
+passwords.txt
+secrets/
+
+# Backups do Active Directory
+backups/
+*.tar.gz
+*.tgz
+*.bak
+
+# Bancos de dados do Samba
+*.ldb
+*.ldb.d/
+*.tdb
+*.keytab
+encrypted_secrets.key
+*.key
+*.pfx
+
+# Maquinas virtuais
+*.ova
+*.ovf
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.vbox
+*.iso
+*.sav
+
+# Videos individuais
+*.mp4
+*.mkv
+*.avi
+*.mov
+
+# Arquivos temporarios
+*.tmp
+*.swp
+*.log
+~$*
+
+# Arquivos do Windows
+Thumbs.db
+desktop.ini
+
+# Editores de codigo
+.vscode/
+.idea/
+
+# Cache
+__pycache__/
+*.pyc
