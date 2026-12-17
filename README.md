@@ -66,30 +66,30 @@ A divisão corresponde às contribuições técnicas individuais. A apresentaç�
 
 ```mermaid
 flowchart TB
-    H[Computador físico Windows / VirtualBox]
-    N[Rede NAT SambaLab — 10.55.0.0/24]
-    I[Internet / DNS externo 1.1.1.1]
+    H["Computador físico Windows / VirtualBox"]
+    N["Rede NAT SambaLab — 10.55.0.0/24"]
+    I["Internet / DNS externo 1.1.1.1"]
     H --- N
     N --- I
-    subgraph U[DC1 — Ubuntu Server 24.04 LTS — 10.55.0.10]
-        D[Docker Engine + Compose]
-        S[Samba AD DC — samba-dc]
-        V1[(samba_etc)]
-        V2[(samba_data)]
-        V3[(samba_cache)]
+    subgraph U["DC1 — Ubuntu Server 24.04 LTS — 10.55.0.10"]
+        D["Docker Engine + Compose"]
+        S["Samba AD DC — samba-dc"]
+        V1[("samba_etc")]
+        V2[("samba_data")]
+        V3[("samba_cache")]
         D --> S
         S --- V1
         S --- V2
         S --- V3
     end
-    subgraph W[CLIENTE01 — Windows 11 Pro — 10.55.0.20]
-        C[Cliente lab.test / RSAT / GPMC]
+    subgraph W["CLIENTE01 — Windows 11 Pro — 10.55.0.20"]
+        C["Cliente lab.test / RSAT / GPMC"]
     end
     N --- D
     N --- C
-    H -. SSH 127.0.0.1:2222 para 22 .-> D
-    C <-->|DNS / LDAP / Kerberos / SMB / RPC| S
-    S -. encaminhamento DNS .-> I
+    H -.->|"SSH 127.0.0.1:2222 para 22"| U
+    C <-->|"DNS / LDAP / Kerberos / SMB / RPC"| S
+    S -.->|"Encaminhamento DNS"| I
 ```
 
 O container utiliza a rede `host` do Ubuntu, portanto os serviços do Samba são acessíveis pelo IP da própria VM, sem um endereço separado de bridge Docker. O DNS do domínio resolve nomes internos e encaminha consultas externas. Os volumes persistentes armazenam configurações, banco de dados e cache, independentemente da recriação do container.
