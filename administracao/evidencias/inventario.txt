@@ -1,0 +1,24 @@
+=== Unidades organizacionais ===
+OU=TI,DC=lab,DC=test
+OU=Financeiro,DC=lab,DC=test
+OU=Administrativo,DC=lab,DC=test
+OU=Domain Controllers,DC=lab,DC=test
+=== Usuarios ===
+ana.adm
+krbtgt
+pedro.adm
+Guest
+maria.ti
+carlos.fin
+joao.ti
+julia.fin
+Administrator
+=== Membros de GG_TI ===
+joao.ti
+maria.ti
+=== Membros de GG_ADMINISTRATIVO ===
+ana.adm
+pedro.adm
+=== Membros de GG_FINANCEIRO ===
+carlos.fin
+julia.fin

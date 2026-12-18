@@ -1,0 +1,26 @@
+=== Validacao Etapa 04: Active Directory ===
+[OK] OU TI
+[OK] Grupo GG_TI na OU TI
+[OK] OU Administrativo
+[OK] Grupo GG_ADMINISTRATIVO na OU Administrativo
+[OK] OU Financeiro
+[OK] Grupo GG_FINANCEIRO na OU Financeiro
+[OK] Usuario joao.ti na OU TI
+[OK] Associacao joao.ti -> GG_TI
+[OK] Conta joao.ti habilitada
+[OK] Usuario maria.ti na OU TI
+[OK] Associacao maria.ti -> GG_TI
+[OK] Conta maria.ti habilitada
+[OK] Usuario pedro.adm na OU Administrativo
+[OK] Associacao pedro.adm -> GG_ADMINISTRATIVO
+[OK] Conta pedro.adm habilitada
+[OK] Usuario ana.adm na OU Administrativo
+[OK] Associacao ana.adm -> GG_ADMINISTRATIVO
+[OK] Conta ana.adm habilitada
+[OK] Usuario carlos.fin na OU Financeiro
+[OK] Associacao carlos.fin -> GG_FINANCEIRO
+[OK] Conta carlos.fin habilitada
+[OK] Usuario julia.fin na OU Financeiro
+[OK] Associacao julia.fin -> GG_FINANCEIRO
+[OK] Conta julia.fin habilitada
+Falhas: 0
