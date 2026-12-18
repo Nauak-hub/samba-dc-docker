@@ -758,8 +758,8 @@ As exportações OVA permitem transportar o laboratório para outro computador c
 
 | Máquina | Formato | Tamanho registrado | Link privado |
 | --- | --- | --- | --- |
-| DC1 — Samba Server | OVA | 2,35 GB | A inserir |
-| CLIENTE01 — Windows | OVA | 28,5 GB | A inserir |
+| DC1 — Samba Server | OVA | 2,35 GB | https://drive.google.com/drive/folders/1UiE7lxs5OZmZG_WbjA2b2eLtd4-bOG1B?usp=sharing |
+| CLIENTE01 — Windows | OVA | 28,5 GB | https://drive.google.com/drive/folders/16O8c7QQXTrPo7Z4PGFPOPyIWzidKWyQ3?usp=drive_link | https://drive.google.com/drive/folders/1mXMoAD61MC_SQtLIrMPdDtgT2KMSsMrk?usp=sharing |
 
 [Evidência das exportações](manutencao/evidencias/07-exportacoes-vms.png). Os links devem conceder acesso apenas aos integrantes e ao professor, porque as VMs contêm contas, dados de autenticação e configurações do domínio. Não disponibilize os discos publicamente. Utilize uma instalação Windows devidamente licenciada para a finalidade pretendida.
 
