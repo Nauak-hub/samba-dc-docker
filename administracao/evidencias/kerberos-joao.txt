@@ -1,0 +1,21 @@
+=== Validacao Kerberos ===
+Informe a senha do dominio quando solicitada (nao a senha do Ubuntu).
+Password for joao.ti@LAB.TEST: 
+Warning: Your password will expire in 41 days on Wed 27 Jan 2027 06:21:53 PM UTC
+Ticket cache: FILE:/tmp/tmp.l6v9f2YYAH/ticket
+Default principal: joao.ti@LAB.TEST
+
+Valid starting       Expires              Service principal
+12/16/2026 18:26:08  12/17/2026 04:26:08  krbtgt/LAB.TEST@LAB.TEST
+	renew until 12/17/2026 18:26:00
+cifs/dc1.lab.test@LAB.TEST: kvno = 1
+Ticket cache: FILE:/tmp/tmp.l6v9f2YYAH/ticket
+Default principal: joao.ti@LAB.TEST
+
+Valid starting       Expires              Service principal
+12/16/2026 18:26:08  12/17/2026 04:26:08  krbtgt/LAB.TEST@LAB.TEST
+	renew until 12/17/2026 18:26:00
+12/16/2026 18:26:08  12/17/2026 04:26:08  cifs/dc1.lab.test@LAB.TEST
+	renew until 12/17/2026 18:26:00
+[OK] TGT e ticket CIFS obtidos; cache destruido.
+Falhas: 0

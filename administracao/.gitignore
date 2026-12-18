@@ -1,0 +1,7 @@
+*.key
+*.ldb
+*.ccache
+krb5cc*
+.env
+senhas*
+backups/

@@ -1,0 +1,15 @@
+Etapa 04 — Administração do Active Directory
+
+Testes de código
+Sintaxe Bash: 6 scripts aprovados.
+Cenário simulado completo: 24 verificações aprovadas, zero falhas.
+Cenário simulado com associação ausente: falha detectada corretamente.
+
+Testes funcionais registrados
+Validação inicial: 24 verificações aprovadas, zero falhas.
+Validação após reinicialização: 24 verificações aprovadas, zero falhas.
+Kerberos de joao.ti: TGT e ticket CIFS obtidos, zero falhas.
+Kerberos após reinicialização: TGT e ticket CIFS obtidos, zero falhas.
+
+Arquivos de referência: ../evidencias/validacao.txt, validacao-pos-reboot.txt,
+kerberos-joao.txt, kerberos-pos-reboot.txt e 05-validacao-ad.png.
