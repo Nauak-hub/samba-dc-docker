@@ -1,0 +1,35 @@
+# Projeto dedicado: os volumes sobrevivem a recriacao do container.
+name: samba-lab
+services:
+  samba-dc:
+    build: .
+    image: samba-lab-ad-dc:2.0
+    container_name: samba-dc
+    hostname: dc1
+    # O DC deve anunciar o IP real da VM, nao o IP de uma bridge Docker.
+    network_mode: host
+    # Laboratorio isolado: ACLs do SYSVOL exigem permissoes elevadas.
+    privileged: true
+    init: true
+    restart: unless-stopped
+    environment:
+      REALM: LAB.TEST
+      DOMAIN: LAB
+      DC_IP: 10.55.0.10
+      DNS_FORWARDER: ${DNS_FORWARDER:-1.1.1.1}
+    extra_hosts:
+      dc1.lab.test: "10.55.0.10"
+      dc1: "10.55.0.10"
+    dns:
+      - 10.55.0.10
+    dns_search:
+      - lab.test
+    volumes:
+      - samba_etc:/etc/samba
+      - samba_data:/var/lib/samba
+      - samba_cache:/var/cache/samba
+      - ./backups:/backups
+volumes:
+  samba_etc:
+  samba_data:
+  samba_cache:

@@ -1,0 +1,16 @@
+VERIFICAÇÃO DOS ARQUIVOS — ETAPA 02
+
+[OK] Sintaxe Bash — entrypoint.sh
+[OK] Sintaxe Bash — instalar-docker.sh
+[OK] Sintaxe Bash — validar-samba.sh
+[OK] Compose — projeto, imagem, container e rede host
+[OK] Compose — domínio, realm, IP e DNS
+[OK] Compose — volumes e destinos
+[OK] Dockerfile — Ubuntu 24.04 e pacote de provisionamento
+
+Verificações de código e configuração: 7 aprovadas.
+
+Resultados funcionais registrados em ../evidencias/:
+Inicial: 12 aprovadas, 0 falhas.
+Pós-restart: 12 aprovadas, 0 falhas.
+Pós-reboot: 12 aprovadas, 0 falhas.
