@@ -1,0 +1,10 @@
+backups/
+*.tar
+*.tar.gz
+*.tar.bz2
+*.ova
+*.vdi
+*.key
+*.ldb
+*.tdb
+*.ccache

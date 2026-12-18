@@ -1,0 +1,9 @@
+Etapa 06 — Validação dos scripts
+
+[OK] backup-online.sh: sintaxe Bash
+[OK] backup.sh: sintaxe Bash
+[OK] testar-restauracao.sh: sintaxe Bash
+[OK] validar-servidor.sh: sintaxe Bash
+
+Total: 4 verificações de sintaxe; 0 falhas.
+Resultados funcionais: consultar evidencias/resultados.md e as capturas correspondentes.
