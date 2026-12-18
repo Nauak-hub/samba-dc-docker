@@ -1,0 +1,36 @@
+=== Validacao Etapa 02 ===
+29.10.2
+[OK] Docker Engine
+Docker Compose version v5.8.1
+[OK] Docker Compose
+[OK] Compose valido
+[OK] Container em execucao
+Version 4.19.5-Ubuntu
+[OK] Versao Samba
+active directory domain controller
+[OK] Papel AD DC
+Forest           : lab.test
+Domain           : lab.test
+Netbios domain   : LAB
+DC name          : dc1.lab.test
+DC netbios name  : DC1
+Server site      : Default-First-Site-Name
+Client site      : Default-First-Site-Name
+[OK] Dominio lab.test
+Administrator
+[OK] Conta Administrator
+10.55.0.10
+[OK] Registro A correto
+0 100 389 dc1.lab.test.
+0 100 389 dc1.lab.test.
+[OK] Registro LDAP SRV
+185.125.190.20
+185.125.190.29
+185.125.190.21
+[OK] Encaminhamento DNS
+/backups bind
+/etc/samba volume
+/var/cache/samba volume
+/var/lib/samba volume
+[OK] Volumes persistentes montados
+Falhas: 0

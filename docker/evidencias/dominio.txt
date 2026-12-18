@@ -1,0 +1,7 @@
+Forest           : lab.test
+Domain           : lab.test
+Netbios domain   : LAB
+DC name          : dc1.lab.test
+DC netbios name  : DC1
+Server site      : Default-First-Site-Name
+Client site      : Default-First-Site-Name
