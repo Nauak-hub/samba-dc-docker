@@ -1,0 +1,3 @@
+# DNS unico do dominio. O Samba encaminha consultas externas.
+search lab.test
+nameserver 10.55.0.10

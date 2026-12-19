@@ -1,0 +1,4 @@
+# Nunca publicar caches, keytabs ou configuracoes privadas.
+krb5cc*
+*.keytab
+*.key
