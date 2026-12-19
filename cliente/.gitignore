@@ -1,0 +1,2 @@
+# Logs binarios do Visualizador de Eventos podem conter dados do ambiente.
+*.evtx
