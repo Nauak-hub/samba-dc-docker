@@ -1,0 +1,14 @@
+ETAPA 05 — INTEGRAÇÃO WINDOWS
+Responsável: JOAO GABRIEL DE OLIVEIRA DEUS
+
+Testes funcionais documentados em 17/12/2026:
+Machine: 16 verificações, 16 aprovações, 0 falhas.
+User (joao.ti): 5 verificações, 5 aprovações, 0 falhas.
+Total: 21 aprovações, 0 falhas.
+Evidências: ../evidencias/06b-validacao-computador.png e ../evidencias/06a-validacao-usuario.png.
+
+Conferência estrutural de testar-dominio.ps1:
+- Modos PreJoin (13 verificações), Machine (16), User (5): conferidos.
+- Retorno 0 em sucesso e 1 em caso de falha: conferido.
+- Verificações de rede, associação, identidade, compartilhamentos e tickets: conferidas.
+- Ausência de senhas explícitas e comandos de alteração do domínio: conferida.
