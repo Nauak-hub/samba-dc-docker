@@ -1,0 +1,11 @@
+=== Conferencia dos arquivos e registros — Etapa 03 ===
+[OK] Sintaxe Bash: testar-kerberos.sh
+[OK] Sintaxe Bash: testar-servicos.sh
+[OK] Configuracao Kerberos: realm LAB.TEST e descoberta do KDC via DNS
+[OK] Modelo de resolucao: DNS exclusivo 10.55.0.10
+[OK] Registro funcional dns-pos-correcao.txt: 12 verificacoes, 0 falhas
+[OK] Registro funcional dns-pos-reboot.txt: 12 verificacoes, 0 falhas
+[OK] Registro funcional validacao-dns.txt: 12 verificacoes, 0 falhas
+[OK] Registro funcional kerberos-pos-reboot.txt: TGT, CIFS, limpeza do cache, 0 falhas
+[OK] Registro funcional validacao-kerberos.txt: TGT, CIFS, limpeza do cache, 0 falhas
+[OK] Integridade das quatro capturas PNG
