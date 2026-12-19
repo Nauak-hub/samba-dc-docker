@@ -754,14 +754,13 @@ Cada integrante deverá disponibilizar um vídeo de até **dois minutos**, expli
 
 ## Máquinas virtuais
 
-As exportações OVA permitem transportar o laboratório para outro computador com VirtualBox. Os tamanhos abaixo correspondem aos arquivos registrados nas evidências; novas exportações podem apresentar valores diferentes.
+As exportações OVA permitem transportar o laboratório para outro computador com VirtualBox. Os tamanhos abaixo correspondem aos arquivos registrados nas evidências; novas exportações podem apresentar valores diferentes. A VM Windows foi compactada via 7-zip, Baixe os arquivos 01, 02, 03 e 04 para ter o arquivo OVA completo.
 
 | Máquina | Formato | Tamanho registrado | Link privado |
 | --- | --- | --- | --- |
 | DC1 — Samba Server | OVA | 2,35 GB | https://drive.google.com/drive/folders/1UiE7lxs5OZmZG_WbjA2b2eLtd4-bOG1B?usp=sharing |
 | CLIENTE01 — Windows | OVA - 7-zip - 01 | 28,5 GB | https://drive.google.com/drive/folders/16O8c7QQXTrPo7Z4PGFPOPyIWzidKWyQ3?usp=drive_link |
 | CLIENTE01 — Windows | OVA - 7-zip - 02, 03, 04 | 28,5 GB | https://drive.google.com/drive/folders/1mXMoAD61MC_SQtLIrMPdDtgT2KMSsMrk?usp=sharing |
-| A VM Windows foi compactada via 7-zip, Baixe os arquivos 01, 02, 03 e 04 para ter o arquivo OVA completo |
 
 [Evidência das exportações](manutencao/evidencias/07-exportacoes-vms.png). Os links devem conceder acesso apenas aos integrantes e ao professor, porque as VMs contêm contas, dados de autenticação e configurações do domínio. Não disponibilize os discos publicamente. Utilize uma instalação Windows devidamente licenciada para a finalidade pretendida.
 
