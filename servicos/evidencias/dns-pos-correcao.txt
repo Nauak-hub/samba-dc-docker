@@ -1,0 +1,14 @@
+=== Validacao Etapa 03: DNS e horario ===
+[OK] Registro A do DC
+[OK] DNS via TCP
+[OK] LDAP SRV
+[OK] Kerberos SRV UDP
+[OK] Kerberos SRV TCP
+[OK] Encaminhamento externo
+[OK] DNS exclusivo do host
+[OK] Consulta SRV pelo DNS padrao
+[OK] Resolucao externa pelo DNS padrao
+[OK] Registro intranet
+[OK] PTR do controlador
+[OK] Horario sincronizado
+Falhas: 0
