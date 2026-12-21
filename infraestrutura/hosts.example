@@ -1,0 +1,4 @@
+# Exemplo das entradas IPv4; preserve entradas IPv6 e outras necessarias.
+127.0.0.1 localhost
+10.55.0.10 dc1.lab.test dc1
+# Nao mantenha dc1 ou dc1.lab.test associado ao loopback 127.0.1.1.
