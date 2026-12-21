@@ -1,0 +1,10 @@
+=== Validacao etapa 01 | 2026-12-16T15:03:37+00:00 ===
+[OK] IP estatico esperado
+[OK] Gateway esperado
+[OK] Hostname e FQDN
+[OK] Resolucao local pelo hosts
+[OK] Resolucao de nomes externos
+[OK] Acesso HTTPS externo
+[OK] Horario sincronizado por NTP
+[OK] Servico SSH ativo
+Falhas: 0
