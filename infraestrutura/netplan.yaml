@@ -1,0 +1,20 @@
+# Modelo da ETAPA 01 (antes de instalar o Samba). Ubuntu Server 24.04 LTS.
+# Confirme a interface e o gateway reais. Edite pelo console da VM.
+# Nao copie sobre a configuracao de um controlador ja funcional.
+# DNS externo provisório. Na etapa 03, o resolvedor efetivo usa 10.55.0.10
+# via /etc/resolv.conf; nao confundir com os valores deste YAML.
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    enp0s3:
+      dhcp4: false
+      addresses:
+        - 10.55.0.10/24
+      routes:
+        - to: default
+          via: 10.55.0.1
+      nameservers:
+        addresses:
+          - 1.1.1.1
+          - 8.8.8.8
