@@ -1,0 +1,17 @@
+RESULTADOS DA VALIDAÇÃO — ETAPA 01
+Responsável: MIKAEL DOS SANTOS GOIS
+
+Verificações funcionais registradas:
+[OK] IP estático esperado
+[OK] Gateway esperado
+[OK] Hostname e FQDN
+[OK] Resolução local pelo hosts
+[OK] Resolução de nomes externos
+[OK] Acesso HTTPS externo
+[OK] Horário sincronizado por NTP
+[OK] Serviço SSH ativo
+
+Validação inicial: 8/8 aprovados | 0 falhas
+Validação após reinicialização: 8/8 aprovados | 0 falhas
+
+Registros: ../evidencias/validacao.txt e ../evidencias/validacao-pos-reboot.txt.
