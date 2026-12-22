@@ -1,0 +1,18 @@
+SAMBA AD DC — ETAPA 07
+Responsável: JOÃO VICTOR ALMEIDA SANTOS PASCON
+
+RESULTADOS FUNCIONAIS — CLIENTE01 (17/12/2026)
+TI (joao.ti): 4 testes, 0 falhas — 05a-validacao-ti.png
+Financeiro (carlos.fin): 4 testes, 0 falhas — 05b-validacao-financeiro.png
+Administrativo (pedro.adm): 6 testes, 0 falhas — 05c-validacao-administrativo.png
+Total: 14 verificações aprovadas, 0 falhas.
+GPMC, gpresult e comportamento visual: evidências 01 a 04.
+Política de senhas: consulta registrada na evidência 06.
+
+CONFERÊNCIA DOS ARQUIVOS
+[OK] configurar-gpo.ps1: sintaxe PowerShell
+[OK] desativar-gpo.ps1: sintaxe PowerShell
+[OK] validar-gpo.ps1: sintaxe PowerShell
+[OK] Nomes das duas GPOs e DNs das OUs iguais na configuração e na reversão.
+[OK] Teste simulado, sem o domínio: GPOs novas e existentes, nome duplicado,
+     wallpaper diferente, sessão incorreta e as seis contas do validador.
